@@ -1,0 +1,543 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+body {
+    min-width: 450px;
+    font-family: 'arial';
+}
+
+.title {
+    font-size: 36px;
+    color: #e07b0f;
+    display: inline;
+    border-bottom: 3px solid #e07b0f;
+}
+
+/* --------------------------- HEADER START --------------------- */
+
+
+
+header .cap {
+    background: linear-gradient(to right, #4a0f98, #e07b0f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 26px;
+    padding-bottom: 26px;
+    color: #fff;
+}
+
+header .cap i {
+    font-size: 51px;
+}
+
+header .cap p {
+    width: 160px;
+    font-size: 18px;
+    margin-left: 20px;
+}
+
+header .menu {
+    background: #000;
+}
+
+header .menu nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .menu nav ul {
+    display: flex;
+}
+
+header .menu nav ul li a {
+    font-size: 18px;
+    color: #fff;
+    padding: 43px 13px;
+    display: flex;
+    border-bottom: 3px solid transparent;
+    transition: 0.5s;
+}
+
+header .menu nav ul li a:hover {
+    border-bottom: 3px solid #e07b0f;
+    color: #e07b0f;
+}
+
+header .text {
+    background: url(../img/header-fon.png) no-repeat center/cover;
+    padding-top: 187px;
+    padding-bottom: 163px;
+}
+
+header .text h1 {
+    font-size: 60px;
+    color: #fff;
+    font-family: 'impact';
+}
+
+header .text p {
+    font-size: 18px;
+    color: #fff;
+    max-width: 580px;
+    width: 100%;
+    margin-top: 35px;
+}
+
+header .text .btn {
+    display: flex;
+    justify-content: space-between;
+    width: 360px;
+    margin-top: 85px;
+}
+
+header .text .btn a {
+    width: 164px;
+    font-size: 18px;
+    height: 42px;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    border-radius: 8px;
+    transition: 0.5s;
+}
+
+header .text .btn a:hover {
+    box-shadow: 0 0 15px 5px #fff;
+    color: #000;
+    background: #fff;
+}
+
+/* --------------------------- FILMS START --------------------- */
+
+
+.film {
+    background: #02153a;
+    padding-top: 68px;
+    padding-bottom: 74px;
+}
+
+.film .film-block {
+    margin-top: 57px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+.film .film-block .box {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.film .film-block .box:hover img {
+    transform: scale(1.5);
+}
+
+.film .film-block .box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1);
+    transition: 0.5s;
+}
+
+.film .film-block .box .box-text {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    background: rgba(0, 0, 0, 0.39);
+    padding: 18px;
+    top: 0;
+    left: 0;
+}
+
+.film .film-block .box .box-text i {
+    font-size: 41px;
+}
+
+.film .film-block .box .box-text h3 {
+    font-size: 24px;
+    margin-top: 23px;
+    margin-bottom: 17px;
+}
+
+/* --------------------------- FON-IMG START --------------------- */
+
+.fon-img {
+    background: url(../img/fon-section.png) no-repeat right;
+    padding-top: 40px;
+    padding-bottom: 60px;
+    background-color: #180207;
+}
+
+.fon-img img {
+    max-width: 440px;
+    width: 100%;
+}
+
+.fon-img p {
+    max-width: 535px;
+    width: 100%;
+    color: #fff;
+    font-size: 18px;
+}
+
+.fon-img a {
+    width: 164px;
+    font-size: 18px;
+    height: 42px;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #000000;
+    border-radius: 8px;
+    transition: 0.5s;
+    margin-top: 50px;
+}
+
+.fon-img a:hover {
+    box-shadow: 0 0 15px 5px #fff;
+}
+
+/* --------------------------- COLLECTIONS START --------------------- */
+
+.collections {
+    padding-top: 70px;
+    padding-bottom: 70px;
+    background: #02153a;
+}
+
+.collections .block {
+    margin-top: 48px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+.collections .block .box {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.collections .block .box .text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    color: #fff;
+    background: linear-gradient(to right, #4a0f988c, #e07b0f8c);
+}
+
+.collections .block .box .box-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1);
+    transition: 0.5s;
+}
+
+.collections .block .box:hover .box-img {
+    transform: scale(1.3);
+}
+
+.collections .block .box .box-plenka {
+    position: absolute;
+    left: 0;
+    top: 5px;
+    z-index: 2;
+    width: 100%;
+}
+
+.collections .block .box .text i {
+    font-size: 41px;
+}
+
+.collections .block .box .text p {
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+.Series {
+    background: #02153a;
+    padding-bottom: 60px;
+}
+
+.Series_h2 {
+    margin-bottom: 40px;
+}
+
+.Series_h2 h2 {
+    font-size: 36px;
+    color: #e07b0f;
+    display: inline;
+    border-bottom: 3px solid #e07b0f;
+}
+
+.Series_box1 {
+    width: 1145px;
+    height: 443px;
+    background: url(../img/series_1.jpg) no-repeat center/cover;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    padding: 0px 10px 0px 10px;
+    border-radius: 8px;
+}
+
+.Series_box1 h1 {
+    font-size: 40px;
+    color: #fff;
+}
+
+.Series_box1 p {
+    color: #fff;
+    font-size: 15px;
+    padding-top: 42px;
+}
+
+.Series_box1 button {
+    width: 163px;
+    height: 40px;
+    font-size: 18px;
+    background: #000;
+    color: #fff;
+    transition: 0.5s;
+    border: none;
+    border-radius: 8px;
+    margin-top: 50px;
+}
+
+.parent h1{
+    font-size: 20px;
+    color: #fff;
+    margin-top: 10px;
+}
+
+.parent a{
+    font-size: 50px;
+    color: #fff;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    gap: 8px;
+    margin-top: 27px;
+    
+}
+
+.div1 {
+    background: url(../img/series_2.jpg) no-repeat center/cover;
+    width: 557px;
+    height: 406px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    margin-right: 30px;
+    grid-column: span 3 / span 3;
+    grid-row: span 6 / span 6;
+}
+
+.div2 {
+    background: url(../img/series_3.jpg) no-repeat center/cover;
+    width: 265px;
+    height: 184px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    margin-right: 10px;
+    grid-row: span 3 / span 3;
+    grid-column-start: 4;
+}
+
+.div3 {
+    background: url(../img/series_4.jpg) no-repeat center/cover;
+    width: 265px;
+    height: 184px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    grid-row: span 3 / span 3;
+    grid-column-start: 5;
+}
+
+.div4 {
+    background: url(../img/series_5.jpg) no-repeat center/cover;
+    width: 265px;
+    height: 184px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    grid-row: span 3 / span 3;
+    grid-column-start: 4;
+    grid-row-start: 4;
+}
+
+.div5 {
+    background: url(../img/series_6.jpg) no-repeat center/cover;
+    width: 265px;
+    height: 184px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    grid-row: span 3 / span 3;
+    grid-column-start: 5;
+    grid-row-start: 4;
+}
+
+footer{
+    width: 100%;
+    height: 90px;
+    background: #e07b0f;
+}
+
+/* --------------------------- JS FEATURES & MODAL --------------------- */
+
+.films-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.film-search {
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: 2px solid #e07b0f;
+    background: #000;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+    width: 260px;
+    transition: 0.3s;
+}
+
+.film-search:focus {
+    box-shadow: 0 0 12px rgba(224, 123, 15, 0.6);
+}
+
+.Series_box1 button {
+    cursor: pointer;
+}
+
+.Series_box1 button:hover {
+    box-shadow: 0 0 15px 5px #fff;
+    color: #000;
+    background: #fff;
+}
+
+.series-card {
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.series-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 15px rgba(224, 123, 15, 0.7);
+}
+
+/* Модальное окно видеоплеера */
+.video-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.video-modal.active {
+    display: flex;
+}
+
+.video-modal-content {
+    background: #02153a;
+    border: 2px solid #e07b0f;
+    border-radius: 12px;
+    max-width: 850px;
+    width: 100%;
+    padding: 20px;
+    box-shadow: 0 0 30px rgba(74, 15, 152, 0.8);
+}
+
+.video-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.video-modal-header h3 {
+    font-size: 24px;
+    color: #e07b0f;
+}
+
+.close-modal {
+    background: #000;
+    color: #fff;
+    border: 1px solid #e07b0f;
+    border-radius: 6px;
+    padding: 6px 14px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-modal:hover {
+    background: #e07b0f;
+    color: #000;
+}
+
+.video-modal video {
+    width: 100%;
+    border-radius: 8px;
+    background: #000;
+    max-height: 75vh;
+}
