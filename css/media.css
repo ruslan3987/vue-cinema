@@ -1,60 +1,119 @@
 
 
+@media (max-width: 992px) {
+    .Series_box1 {
+        width: 100%;
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .parent {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+        gap: 15px;
+    }
+
+    .div1, .div2, .div3, .div4, .div5 {
+        width: 100%;
+        height: 220px;
+        margin-right: 0;
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .div1 {
+        grid-column: span 2;
+        height: 280px;
+    }
+
+    .film .film-block {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
 @media (max-width: 580px) {
-    header nav{
+    body {
+        min-width: 100%;
+        overflow-x: hidden;
+    }
+
+    header nav {
         flex-direction: column;
         padding-top: 20px;
     }
-    header .menu nav ul li a{
-        padding: 23px;
+
+    header .menu nav ul li a {
+        padding: 15px 10px;
+        font-size: 16px;
     }
-    
-    header .cap i{
+
+    header .cap i {
         font-size: 30px;
     }
-    
-    header .cap p{
+
+    header .cap p {
         font-size: 13px;
         margin-left: 10px;
     }
-    
+
     header .text {
         padding: 60px 0;
     }
-    
-    header .text h1{
-        font-size: 40px;
+
+    header .text h1 {
+        font-size: 36px;
     }
-    
-    header .text p{
+
+    header .text p {
         font-size: 16px;
     }
-    
-    header .text .btn{
+
+    header .text .btn {
         flex-direction: column;
         width: 100%;
-        margin-top: 50px;
+        margin-top: 40px;
     }
-    
-    header .text .btn a{
+
+    header .text .btn a {
         margin-bottom: 10px;
         width: 100%;
     }
 
-    .films-header{
+    .films-header {
         flex-direction: column;
         align-items: flex-start;
     }
 
-    .film-search{
+    .film-search {
         width: 100%;
     }
 
-    .video-modal-content{
+    .film .film-block {
+        grid-template-columns: 1fr;
+    }
+
+    .collections .block {
+        grid-template-columns: 1fr;
+    }
+
+    .parent {
+        grid-template-columns: 1fr;
+    }
+
+    .div1 {
+        grid-column: auto;
+        height: 220px;
+    }
+
+    .Series_box1 h1 {
+        font-size: 28px;
+    }
+
+    .video-modal-content {
         padding: 15px;
     }
 
-    .video-modal-header h3{
+    .video-modal-header h3 {
         font-size: 18px;
     }
 }
