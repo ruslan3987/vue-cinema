@@ -135,7 +135,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (info) {
                 seriesMainTitle.textContent = title;
                 seriesMainDesc.textContent = info.desc;
-                seriesBanner.style.background = linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url(${info.img}) no-repeat center/cover;
+                seriesBanner.style.background = `linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url(${info.img}) no-repeat center/cover`;
                 seriesBanner.scrollIntoView({ behavior: 'smooth', block: 'center' });
             }
         });
